@@ -1,0 +1,68 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "订单管理系统"
+			}
+		},
+		// 客户管理相关页面
+		{
+			"path": "pages/customer/apply",
+			"style": {
+				"navigationBarTitleText": "客户入网申请"
+			}
+		},
+		{
+			"path": "pages/customer/approval",
+			"style": {
+				"navigationBarTitleText": "客户入网审批"
+			}
+		},
+		{
+			"path": "pages/customer/search",
+			"style": {
+				"navigationBarTitleText": "客户查询"
+			}
+		},
+		// 合同管理相关页面
+		{
+			"path": "pages/contract/input",
+			"style": {
+				"navigationBarTitleText": "合同录入"
+			}
+		},
+		{
+			"path": "pages/contract/approval",
+			"style": {
+				"navigationBarTitleText": "合同审批"
+			}
+		},
+		{
+			"path": "pages/contract/select-customer",
+			"style": {
+				"navigationBarTitleText": "选择客户"
+			}
+		},
+		// 开票管理
+		{
+			"path": "pages/invoice/input",
+			"style": {
+				"navigationBarTitleText": "开票管理"
+			}
+		},
+		// 欠票查询
+		{
+			"path": "pages/invoice/search",
+			"style": {
+				"navigationBarTitleText": "欠票查询"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "订单管理系统",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	}
+}

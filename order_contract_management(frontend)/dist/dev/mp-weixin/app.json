@@ -1,0 +1,20 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/customer/apply",
+    "pages/customer/approval",
+    "pages/customer/search",
+    "pages/contract/input",
+    "pages/contract/approval",
+    "pages/contract/select-customer",
+    "pages/invoice/input",
+    "pages/invoice/search"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "订单管理系统",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "usingComponents": {}
+}

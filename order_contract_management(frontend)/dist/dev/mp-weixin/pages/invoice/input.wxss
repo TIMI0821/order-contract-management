@@ -1,0 +1,67 @@
+
+.container {
+  padding: 20rpx;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+.form-container {
+  background-color: white;
+  border-radius: 10rpx;
+  padding: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+.form-item {
+  margin-bottom: 30rpx;
+}
+.label {
+  display: block;
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 10rpx;
+  font-weight: 500;
+}
+.input {
+  border: 1rpx solid #ddd;
+  border-radius: 5rpx;
+  padding: 20rpx;
+  font-size: 28rpx;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 80rpx;
+  display: flex;
+  align-items: center;
+}
+.picker {
+  border: 1rpx solid #ddd;
+  border-radius: 5rpx;
+  padding: 20rpx;
+  font-size: 28rpx;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 80rpx;
+  display: flex;
+  align-items: center;
+  color: #666;
+}
+.button-group {
+  display: flex;
+  gap: 20rpx;
+  margin-top: 40rpx;
+}
+.btn {
+  flex: 1;
+  padding: 20rpx;
+  border-radius: 5rpx;
+  font-size: 28rpx;
+  font-weight: 500;
+}
+.btn.primary {
+  background-color: #1E90FF;
+  color: white;
+  border: none;
+}
+.btn.default {
+  background-color: #f5f5f5;
+  color: #333;
+  border: 1rpx solid #ddd;
+}
